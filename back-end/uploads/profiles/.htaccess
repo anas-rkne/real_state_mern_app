@@ -1,0 +1,12 @@
+# Protect files from direct access
+Options -Indexes
+<FilesMatch "\.(php|php5|phtml|pl|cgi|py|sh|sql)$">
+  Order Deny,Allow
+  Deny from all
+</FilesMatch>
+
+# Prevent viewing of .htaccess and .gitkeep
+<FilesMatch "^\.(htaccess|gitkeep)$">
+  Order Allow,Deny
+  Deny from all
+</FilesMatch>

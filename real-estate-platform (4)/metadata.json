@@ -1,0 +1,5 @@
+{
+  "name": "Real Estate Platform",
+  "description": "A comprehensive real estate platform with user and admin dashboards, property listings, and chat.",
+  "requestFramePermissions": []
+}
